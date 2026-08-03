@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# vendored: not this project's code, and 3.9 MB of it would otherwise
+# dominate the language bar and every `git grep`-shaped search on GitHub
+third_party/** linguist-vendored
+
+# the spec and the design notes are prose, not source
+docs/** linguist-documentation
+
+# test fixture: a real recording, never diff it as text
+*.wav binary
